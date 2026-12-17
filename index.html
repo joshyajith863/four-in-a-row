@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four in a Row</title>
+  <meta name="description" content="Drop discs into a 7×6 grid and line up four before the computer does, horizontally, vertically or diagonally.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    canvas { cursor: pointer; width: 490px; }
+  </style>
+</head>
+<body>
+  <h1>Four in a Row</h1>
+  <p class="how">You are yellow. Click a column to drop a disc. Get four in a row in any direction to win.</p>
+  <div class="hud">You <b id="sy">0</b> Computer <b id="sr">0</b></div>
+  <canvas id="c" width="980" height="840" aria-label="Game board"></canvas>
+  <p class="msg" id="msg">Your move.</p>
+  <button class="primary" id="restart">New game</button>
+  <script src="game.js"></script>
+</body>
+</html>
